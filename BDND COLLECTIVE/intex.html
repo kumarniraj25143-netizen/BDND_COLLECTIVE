@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BDND Collective - Luxury Artificial Flowers</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- CSS File Link -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <div class="imagebdnd">
+                    <img src="p:\BDND COLLECTIVE\1000348716.ico">
+                </div>
+                <div class=" brand-name">BDND COLLECTIVE</div>
+                <!-- <div class=" brand-name1">COLLECTIVE</div> -->
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" onclick="scrollToSection('home')">Home</a></li>
+                <li><a href="#gallery" onclick="scrollToSection('gallery')">Gallery</a></li>
+                <li><a href="#products" onclick="scrollToSection('products')">Products</a></li>
+                <li><a href="#shop" onclick="scrollToSection('shop')">Shop</a></li>
+            </ul>
+            <button class="mobile-menu-btn" onclick="toggleMobileMenu()">☰</button>
+            <button class="cart-btn" onclick="openCart()">
+                🛒 Cart <span class="cart-count" id="cartCount">0</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="luxury-text">ETERNAL ELEGANCE</h1>
+            <p class="hero-subtitle">🌸 Luxury Artificial Flowers 🌸</p>
+            <p class="hero-description">
+                Timeless beauty that never fades. Premium handcrafted artificial flowers for luxury living.
+            </p>
+            <button class="btn-gold" onclick="scrollToSection('products')">🛍️ Shop Collection</button>
+            <button class="btn-gold" onclick="scrollToSection('gallery')">🎨 View Gallery</button>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery">
+        <div class="container">
+            <h2 class="section-title">Our Gallery</h2>
+            <div class="slider">
+                <div class="slide active">
+                    <img src="p:\BDND COLLECTIVE\image\beautiful-house-plants-flower-pots-table.jpg"
+                        alt="Elegant Roses">
+                    <div class="slide-caption">Elegant Roses</div>
+                </div>
+                <div class="slide">
+                    <img src="p:\BDND COLLECTIVE\image\beautiful-shot-flowers-white-planter-pots-with-white-background.jpg"
+                        alt="White Lilies">
+                    <div class="slide-caption">White Lilies</div>
+                </div>
+                <div class="slide">
+                    <img src="p:\BDND COLLECTIVE\image\genephoto365-pot-4542113_1920.jpg"
+                        alt="Mixed Bouquet">
+                    <div class="slide-caption">Mixed Bouquet</div>
+                </div>
+                <div class="slide">
+                    <img src="p:\BDND COLLECTIVE\image\baycengiz-living-room-8254772_1920.jpg"
+                        alt="Golden Orchids">
+                    <div class="slide-caption">Golden Orchids</div>
+                </div>
+                <div class="slide">
+                    <img src="p:\BDND COLLECTIVE\image\luca_finardi-bonsai-6114252_1920.jpg"
+                        alt="Pink Peonies">
+                    <div class="slide-caption">Pink Peonies</div>
+                </div>
+                <div class="slide">
+                    <img src="p:\BDND COLLECTIVE\image\minimal-floral-arrangement-red-surface (3).jpg"
+                        alt="Bright Sunflowers">
+                    <div class="slide-caption">Bright Sunflowers</div>
+                </div>
+
+                <button class="slider-nav prev" onclick="changeSlide(-1)">‹</button>
+                <button class="slider-nav next" onclick="changeSlide(1)">›</button>
+            </div>
+            <div class="dots" id="dots"></div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="bg-products">
+        <div class="container">
+            <h2 class="section-title">Our Collection</h2>
+            <div class="products-grid" id="productsGrid"></div>
+        </div>
+    </section>
+
+    <!-- Shop Platforms -->
+    <section id="shop">
+        <div class="container">
+            <h2 class="section-title">Shop Now</h2>
+            <p style="text-align: center; font-size: 1.3rem; color: #666; margin-bottom: 2rem;">
+                Available on all major platforms
+            </p>
+            <div class="platforms-grid">
+                <a href="https://www.amazon.in/" class="platform-card">
+                    <div class="platform-icon">🛒</div>
+                    <div class="platform-name">Amazon</div>
+                </a>
+                <a href="https://www.flipkart.com/" class="platform-card">
+                    <div class="platform-icon">🛍️</div>
+                    <div class="platform-name">Flipkart</div>
+                </a>
+                <a href="https://www.meesho.com/" class="platform-card">
+                    <div class="platform-icon">👜</div>
+                    <div class="platform-name">Meesho</div>
+                </a>
+                <a href="https://www.meesho.com/" class="platform-card">
+                    <div class="platform-icon">📸</div>
+                    <div class="platform-name">Instagram</div>
+                </a>
+                <a href="https://www.meesho.com/" class="platform-card">
+                    <div class="platform-icon">🌐</div>
+                    <div class="platform-name">Website</div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <p style="text-align: center; font-size: 1.2rem; color: #666; margin-bottom: 2rem;">
+                Have questions? We'd love to hear from you.
+            </p>
+            <form class="contact-form" id="contactForm">
+                <div class="form-group">
+                    <label for="name">Name *</label>
+                    <input type="text" id="name" name="name" required placeholder="Your name">
+                </div>
+                <div class="form-group">
+                    <label for="email">Email *</label>
+                    <input type="email" id="email" name="email" required placeholder="your@email.com">
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone</label>
+                    <input type="tel" id="phone" name="phone" placeholder="+91 XXXXXXXXXX">
+                </div>
+                <div class="form-group">
+                    <label for="message">Message *</label>
+                    <textarea id="message" name="message" rows="5" required
+                        placeholder="Tell us about your requirements..."></textarea>
+                </div>
+                <button type="submit" class="btn-gold" style="width: 100%;">✉️ Send Message</button>
+                <div class="success-message" id="successMessage">
+                    Thank you! Your message has been sent successfully.
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-brand">BDND Collective</div>
+            <p style="font-size: 1.1rem; opacity: 0.8; margin-bottom: 2rem;">
+                Crafting eternal beauty with luxury artificial flowers 🌸✨
+            </p>
+            <div class="social-links">
+                <a href="https://instagram.com" target="_blank">📷</a>
+                <a href="https://wa.me/1234567890" target="_blank">💬</a>
+                <a href="mailto:contact@bdnd.com">✉️</a>
+            </div>
+            <p style="opacity: 0.6;">© 2024 BDND Collective. All rights reserved.</p>
+            <p style="opacity: 0.5; margin-top: 0.5rem;">Handcrafted with ❤️ for luxury living</p>
+        </div>
+    </footer>
+
+    <!-- Cart Modal -->
+    <div class="cart-overlay" id="cartOverlay" onclick="closeCart()"></div>
+    <div class="cart-modal" id="cartModal">
+        <div class="cart-header">
+            <h2>🛒 Your Cart</h2>
+            <button class="close-cart" onclick="closeCart()">×</button>
+        </div>
+        <div class="cart-items" id="cartItems"></div>
+        <div class="cart-total">
+            Total: ₹<span id="cartTotal">0</span>
+        </div>
+        <button class="btn-gold" style="width: 100%; margin-top: 1rem;">Proceed to Checkout</button>
+    </div>
+
+    <!-- JavaScript File Link -->
+    <script src="script.js"></script>
+</body>
+
+</html>
